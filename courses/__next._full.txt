@@ -1,0 +1,36 @@
+1:"$Sreact.fragment"
+2:"static/chunks/500-fc3b64d9ff4a32a7.js"
+3:"static/chunks/626-f27ba30c82079680.js"
+4:"static/chunks/app/layout-e17f0ad97c124944.js"
+5:I[1656,["500","$2","626","$3","177","$4"],"Shell"]
+6:I[7121,[],""]
+7:I[4581,[],""]
+8:"static/chunks/44530001-1169a7eb4c494055.js"
+9:"static/chunks/736-0d115442fe7338e2.js"
+a:"static/chunks/178-12719ed5f2c2020d.js"
+b:"static/chunks/277-3f190e5f7de85292.js"
+c:"static/chunks/480-ceb4c6e1e9333f34.js"
+d:"static/chunks/623-706623758194eb4e.js"
+e:"static/chunks/557-eb0fc9fa71a822ca.js"
+f:"static/chunks/app/courses/page-fa51660b0995c1a1.js"
+10:I[8500,["730","$8","500","$2","736","$9","626","$3","178","$a","277","$b","480","$c","623","$d","557","$e","295","$f"],""]
+11:I[893,["500","$2","626","$3","177","$4"],"Consent"]
+15:I[6959,["730","$8","500","$2","736","$9","626","$3","178","$a","277","$b","480","$c","623","$d","557","$e","295","$f"],"CourseExplorer"]
+16:I[4571,["730","$8","500","$2","736","$9","626","$3","178","$a","277","$b","480","$c","623","$d","557","$e","295","$f"],"WhatsApp"]
+17:I[484,[],"OutletBoundary"]
+18:"$Sreact.suspense"
+1a:"ViewportBoundary"
+1b:I[484,[],"$1a"]
+1d:"MetadataBoundary"
+1e:I[484,[],"$1d"]
+20:I[7123,[],"default",1]
+:HL["/_next/static/css/d22b7d66267b40c8.css","style"]
+13:X
+14:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[[["$","section",null,{"className":"page-hero","children":["$","div",null,{"className":"container","children":[["$","div",null,{"className":"breadcrumb","children":[["$","$L10",null,{"href":"/","children":"Home"}]," / ","Explore courses"]}],["$","span",null,{"className":"eyebrow","children":"Explore courses"}],["$","h1",null,{"children":"Find what sparks your curiosity."}],["$","p",null,{"children":"There’s more than one way to build a bright future. Explore your interests, understand the pathways, and make an informed next move."}]]}]}],["$","section",null,{"className":"section container","children":["$","$L15",null,{}]}],["$","section",null,{"className":"container final-cta","children":[["$","div",null,{"children":[["$","span",null,{"className":"eyebrow","children":"A BRIGHTER FUTURE STARTS WITH A CONVERSATION"}],["$","h2",null,{"children":["You don’t have to figure",["$","br",null,{}],"it all out on your own."]}],["$","p",null,{"children":"Let’s make your next step a more confident one."}]]}],["$","div",null,{"className":"cta-actions","children":[["$","$L10",null,{"href":"/contact/","children":"Book Free Counselling","className":"button button-light","ref":null}],["$","$L16",null,{"course":"$undefined"}]]}],["$","svg",null,{"ref":"$undefined","xmlns":"http://www.w3.org/2000/svg","width":200,"height":200,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-book-open cta-watermark","children":[["$","path","1akyts",{"d":"M12 7v14"}],["$","path","ruj8y",{"d":"M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"}],"$undefined"]}]]}]],null,["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]]}],"p":false,"v":null}}]]
+12:[["children",{"s":"courses","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$13"},"c":"$Q14"}]]
+0:{"P":null,"c":["","courses",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/d22b7d66267b40c8.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":[["$","$L5",null,{"children":["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","section",null,{"className":"section container empty-state","children":[["$","span",null,{"className":"eyebrow","children":"LET’S GET YOU BACK ON TRACK"}],["$","h1",null,{"children":"That page isn’t here."}],["$","p",null,{"children":"Explore your options from the homepage, or get in touch with a question."}],["$","$L10",null,{"href":"/","children":"Back to Home","className":"button button-primary","ref":null}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$L11",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Q12"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1b",null,{"children":"$L1c"}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":"$L1f"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$20",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"c2N33nN_rS1-yWrcWuejh"}
+13:C
+1c:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+21:I[6869,[],"IconMark"]
+19:null
+1f:[["$","title","0",{"children":"Explore undergraduate courses | Bright Future Consultancy"}],["$","meta","1",{"name":"description","content":"Discover undergraduate courses, try an interest-based course finder, compare qualifications and plan your next step after Class 12."}],["$","link","2",{"rel":"canonical","href":"https://navneetmzn.github.io/courses/"}],["$","meta","3",{"property":"og:title","content":"Bright Future Consultancy"}],["$","meta","4",{"property":"og:description","content":"Your future. Your possibilities. Personal education guidance after Class 12."}],["$","meta","5",{"property":"og:locale","content":"en_IN"}],["$","meta","6",{"property":"og:type","content":"website"}],["$","meta","7",{"name":"twitter:card","content":"summary"}],["$","meta","8",{"name":"twitter:title","content":"Bright Future Consultancy"}],["$","meta","9",{"name":"twitter:description","content":"Your future. Your possibilities. Personal education guidance after Class 12."}],["$","link","10",{"rel":"icon","href":"/favicon.svg"}],["$","$L21","11",{}]]

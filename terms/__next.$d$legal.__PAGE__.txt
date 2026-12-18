@@ -1,0 +1,33 @@
+1:"$Sreact.fragment"
+2:"static/chunks/500-fc3b64d9ff4a32a7.js"
+3:"static/chunks/626-f27ba30c82079680.js"
+4:"static/chunks/app/layout-e17f0ad97c124944.js"
+5:I[1656,["500","$2","626","$3","177","$4"],"Shell"]
+6:I[7121,[],""]
+7:I[4581,[],""]
+8:"static/chunks/app/%5Blegal%5D/page-7346a83b49c7fe42.js"
+9:I[8500,["500","$2","168","$8"],""]
+a:I[893,["500","$2","626","$3","177","$4"],"Consent"]
+11:I[484,[],"OutletBoundary"]
+12:"$Sreact.suspense"
+15:"ViewportBoundary"
+16:I[484,[],"$15"]
+17:"MetadataBoundary"
+18:I[484,[],"$17"]
+19:I[6869,[],"IconMark"]
+:HL["/_next/static/css/d22b7d66267b40c8.css","style"]
+c:X
+f:X
+f:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","section",null,{"className":"page-hero","children":["$","div",null,{"className":"container","children":[["$","div",null,{"className":"breadcrumb","children":[["$","$L9",null,{"href":"/","children":"Home"}]," / ","Transparency & your choices"]}],["$","span",null,{"className":"eyebrow","children":"Transparency & your choices"}],["$","h1",null,{"children":"Terms & Conditions"}],["$","p",null,{"children":"Clear information about our services, your data and the choices available to you."}]]}]}],["$","article",null,{"className":"section container prose","children":[["$","div",null,{"className":"legal-draft","children":[["$","strong",null,{"children":"Draft for professional review."}]," Business-specific terms and privacy operations must be reviewed before public launch. This page is editable and is not legal advice."]}],[["$","section","Our role",{"children":[["$","h2",null,{"children":"Our role"}],["$","p",null,{"children":"We offer education information and counselling assistance. We are not a university, admission authority, scholarship provider or lender."}]]}],["$","section","Decisions remain with providers",{"children":[["$","h2",null,{"children":"Decisions remain with providers"}],["$","p",null,{"children":"Admission, course eligibility, scholarships and lending decisions are made by the relevant institutions. No admission, scholarship, placement or loan outcome is guaranteed."}]]}],["$","section","Initial counselling and fees",{"children":[["$","h2",null,{"children":"Initial counselling and fees"}],["$","p",null,{"children":"The initial counselling conversation is free. Scope, charges and applicable cancellation or refund terms for any optional paid service must be provided and accepted before purchase."}]]}],["$","section","Checking current information",{"children":[["$","h2",null,{"children":"Checking current information"}],["$","p",null,{"children":"General course information is a starting point. Confirm recognition, current eligibility, fees and deadlines with official sources."}]]}],["$","section","Responsible use",{"children":[["$","h2",null,{"children":"Responsible use"}],["$","p",null,{"children":"Submit accurate information and use the site for legitimate enquiries. Do not submit someone else’s personal details without appropriate authority."}]]}],["$","section","Questions and disputes",{"children":[["$","h2",null,{"children":"Questions and disputes"}],["$","p",null,{"children":"Contact B.futureconsultant@gmail.com to raise a concern. Applicable jurisdiction, dispute procedures and business legal identity must be reviewed and completed before these terms are finalised."}]]}]],["$","p",null,{"children":["$","a",null,{"href":"mailto:B.futureconsultant@gmail.com","children":["Contact us: ","B.futureconsultant@gmail.com"]}]}]]}]],null,["$","$L11",null,{"children":["$","$12",null,{"name":"Next.MetadataOutlet","children":"$@13"}]}]]}],"p":"$@14","v":null,"s":"$c"}}]]
+d:[["children",{"s":{"n":"legal","t":"d","k":"terms","s":["_not-found","_global-error","about","admin","admissions","career-guidance","colleges","contact","course-finder","courses","resources","robots.txt","scholarships","sitemap.xml"]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@e","v":"$f","s":"$c"},"c":"$Q10"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/d22b7d66267b40c8.css","precedence":"next"}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":[["$","$L5",null,{"children":["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}],"notFound":[["$","section",null,{"className":"section container empty-state","children":[["$","span",null,{"className":"eyebrow","children":"LET’S GET YOU BACK ON TRACK"}],["$","h1",null,{"children":"That page isn’t here."}],["$","p",null,{"children":"Explore your options from the homepage, or get in touch with a question."}],["$","$L9",null,{"href":"/","children":"Back to Home","className":"button button-primary","ref":null}]]}],[]]}]}],["$","$La",null,{}]]}]}]]}],"p":"$@b","v":null,"s":"$c"},"c":"$Qd"},"h":{"r":["$","$1","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$12",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Terms & Conditions | Bright Future Consultancy"}],["$","meta","1",{"name":"description","content":"Find clarity after Class 12. Explore courses, compare college options and get free initial education counselling with Bright Future Consultancy."}],["$","meta","2",{"name":"robots","content":"noindex, follow"}],["$","link","3",{"rel":"canonical","href":"https://navneetmzn.github.io/terms/"}],["$","meta","4",{"property":"og:title","content":"Bright Future Consultancy"}],["$","meta","5",{"property":"og:description","content":"Your future. Your possibilities. Personal education guidance after Class 12."}],["$","meta","6",{"property":"og:locale","content":"en_IN"}],["$","meta","7",{"property":"og:type","content":"website"}],["$","meta","8",{"name":"twitter:card","content":"summary"}],["$","meta","9",{"name":"twitter:title","content":"Bright Future Consultancy"}],["$","meta","10",{"name":"twitter:description","content":"Your future. Your possibilities. Personal education guidance after Class 12."}],["$","link","11",{"rel":"icon","href":"/favicon.svg"}],["$","$L19","12",{}]]}]}],null]}],null]}],"p":"$@1a","v":null,"s":"$c"}},"a":"$@1b","u":"$@1c","b":"c2N33nN_rS1-yWrcWuejh"}
+13:null
+c:300
+1c:true
+c:C
+1b:0
+e:"$undefined"
+b:"$undefined"
+1a:"$undefined"
+14:"$undefined"

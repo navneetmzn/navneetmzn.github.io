@@ -1,0 +1,6 @@
+User-Agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /admissions/
+
+Sitemap: https://navneetmzn.github.io/sitemap.xml
