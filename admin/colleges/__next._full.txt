@@ -1,25 +1,25 @@
 1:"$Sreact.fragment"
-2:"static/chunks/500-fc3b64d9ff4a32a7.js"
-3:"static/chunks/626-f27ba30c82079680.js"
-4:"static/chunks/app/layout-e17f0ad97c124944.js"
-5:I[1656,["500","$2","626","$3","177","$4"],"Shell"]
+2:"static/chunks/8500-107859ed31978aa3.js"
+3:"static/chunks/6626-e551795427742032.js"
+4:"static/chunks/app/layout-d8ae01eac792984a.js"
+5:I[1656,["8500","$2","6626","$3","7177","$4"],"Shell"]
 6:I[7121,[],""]
 7:I[4581,[],""]
 8:"static/chunks/736-0d115442fe7338e2.js"
-9:"static/chunks/840-e04d7917d25c01e1.js"
-a:"static/chunks/277-3f190e5f7de85292.js"
-b:"static/chunks/346-8aa22b45a15f2b4f.js"
-c:"static/chunks/app/page-879d452d0b940383.js"
-d:I[8500,["500","$2","736","$8","626","$3","840","$9","277","$a","346","$b","974","$c"],""]
-e:I[893,["500","$2","626","$3","177","$4"],"Consent"]
-13:"static/chunks/44530001-1169a7eb4c494055.js"
-14:"static/chunks/178-12719ed5f2c2020d.js"
-15:"static/chunks/480-ceb4c6e1e9333f34.js"
-16:"static/chunks/947-7d7ada78cf1f3186.js"
-17:"static/chunks/113-6f18555989cc0029.js"
-18:"static/chunks/539-43490e053cf000ec.js"
-19:"static/chunks/app/admin/colleges/page-59bc3c2fa980ad61.js"
-1a:I[6631,["730","$13","500","$2","736","$8","626","$3","178","$14","277","$a","480","$15","947","$16","113","$17","539","$18","93","$19"],"CollegeAdmin"]
+9:"static/chunks/5840-6efdffc7f9187088.js"
+a:"static/chunks/6277-fb6ac35592ddadd1.js"
+b:"static/chunks/9782-35a6ea63763a0911.js"
+c:"static/chunks/app/page-09974309b56d06e6.js"
+d:I[8500,["8500","$2","736","$8","6626","$3","5840","$9","6277","$a","9782","$b","8974","$c"],""]
+e:I[893,["8500","$2","6626","$3","7177","$4"],"Consent"]
+13:"static/chunks/44530001-f89b4e82f73c8d3e.js"
+14:"static/chunks/4178-1b4c8e148da090b2.js"
+15:"static/chunks/2480-df04d90aa0eafbed.js"
+16:"static/chunks/8947-243d1c02af591093.js"
+17:"static/chunks/113-a7acf523444e3ebc.js"
+18:"static/chunks/2539-d1b2d27acb5c445d.js"
+19:"static/chunks/app/admin/colleges/page-7198fc8ce48a0c30.js"
+1a:I[6027,["5730","$13","8500","$2","736","$8","6626","$3","4178","$14","6277","$a","2480","$15","8947","$16","113","$17","2539","$18","93","$19"],"CollegeAdmin"]
 1b:I[484,[],"OutletBoundary"]
 1c:"$Sreact.suspense"
 1e:"ViewportBoundary"
@@ -27,14 +27,15 @@ e:I[893,["500","$2","626","$3","177","$4"],"Consent"]
 21:"MetadataBoundary"
 22:I[484,[],"$21"]
 24:I[7123,[],"default",1]
-:HL["/_next/static/css/d22b7d66267b40c8.css","style"]
+:HL["/_next/static/css/6d3030ca2df82eda.css","style"]
+:HL["/_next/static/css/c685ae06251bc5be.css","style"]
 10:X
 12:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","$L1a",null,{}],null,["$","$L1b",null,{"children":["$","$1c",null,{"name":"Next.MetadataOutlet","children":"$@1d"}]}]]}],"p":false,"v":null}}]]
 11:[["children",{"s":"colleges","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q12"}]]
 f:[["children",{"s":"admin","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q11"}]]
-0:{"P":null,"c":["","admin","colleges",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/d22b7d66267b40c8.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":[["$","$L5",null,{"children":["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","section",null,{"className":"section container empty-state","children":[["$","span",null,{"className":"eyebrow","children":"LET’S GET YOU BACK ON TRACK"}],["$","h1",null,{"children":"That page isn’t here."}],["$","p",null,{"children":"Explore your options from the homepage, or get in touch with a question."}],["$","$Ld",null,{"href":"/","children":"Back to Home","className":"button button-primary","ref":null}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Le",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qf"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1f",null,{"children":"$L20"}],["$","$L22",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1c",null,{"name":"Next.Metadata","children":"$L23"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$24",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"c2N33nN_rS1-yWrcWuejh"}
+0:{"P":null,"c":["","admin","colleges",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/6d3030ca2df82eda.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/c685ae06251bc5be.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":[["$","$L5",null,{"children":["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","section",null,{"className":"section container empty-state","children":[["$","span",null,{"className":"eyebrow","children":"LET’S GET YOU BACK ON TRACK"}],["$","h1",null,{"children":"That page isn’t here."}],["$","p",null,{"children":"Explore your options from the homepage, or get in touch with a question."}],["$","$Ld",null,{"href":"/","children":"Back to Home","className":"button button-primary","ref":null}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Le",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qf"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1f",null,{"children":"$L20"}],["$","$L22",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1c",null,{"name":"Next.Metadata","children":"$L23"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$24",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"v7F5Bc7hxy28VGdeqDhSY"}
 10:C
-20:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+20:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#a8104a"}]]
 25:I[6869,[],"IconMark"]
 1d:null
-23:[["$","title","0",{"children":"Manage colleges & universities | Bright Future Consultancy"}],["$","meta","1",{"name":"description","content":"Find clarity after Class 12. Explore courses, compare college options and get free initial education counselling with Bright Future Consultancy."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","meta","3",{"property":"og:title","content":"Bright Future Consultancy"}],["$","meta","4",{"property":"og:description","content":"Your future. Your possibilities. Personal education guidance after Class 12."}],["$","meta","5",{"property":"og:locale","content":"en_IN"}],["$","meta","6",{"property":"og:type","content":"website"}],["$","meta","7",{"name":"twitter:card","content":"summary"}],["$","meta","8",{"name":"twitter:title","content":"Bright Future Consultancy"}],["$","meta","9",{"name":"twitter:description","content":"Your future. Your possibilities. Personal education guidance after Class 12."}],["$","link","10",{"rel":"icon","href":"/favicon.svg"}],["$","$L25","11",{}]]
+23:[["$","title","0",{"children":"Manage colleges & universities | Bright Future Consultancy"}],["$","meta","1",{"name":"description","content":"Find clarity after Class 12. Explore courses, compare college options and get free initial education counselling with Bright Future Consultancy."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","meta","3",{"property":"og:title","content":"Bright Future Consultancy"}],["$","meta","4",{"property":"og:description","content":"Your future. Your possibilities. Personal education guidance after Class 12."}],["$","meta","5",{"property":"og:locale","content":"en_IN"}],["$","meta","6",{"property":"og:image","content":"https://navneetmzn.github.io/brand/share.jpg"}],["$","meta","7",{"property":"og:image:width","content":"1200"}],["$","meta","8",{"property":"og:image:height","content":"630"}],["$","meta","9",{"property":"og:image:alt","content":"Bright Future Consultancy logo"}],["$","meta","10",{"property":"og:type","content":"website"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Bright Future Consultancy"}],["$","meta","13",{"name":"twitter:description","content":"Your future. Your possibilities. Personal education guidance after Class 12."}],["$","meta","14",{"name":"twitter:image","content":"https://navneetmzn.github.io/brand/share.jpg"}],["$","meta","15",{"name":"twitter:image:alt","content":"Bright Future Consultancy logo"}],["$","meta","16",{"name":"twitter:image:width","content":"1200"}],["$","meta","17",{"name":"twitter:image:height","content":"630"}],["$","link","18",{"rel":"icon","href":"/favicon.ico","sizes":"32x32 48x48"}],["$","link","19",{"rel":"icon","href":"/brand/icon-192.png","type":"image/png","sizes":"192x192"}],["$","link","20",{"rel":"apple-touch-icon","href":"/brand/apple-touch-icon.png"}],["$","$L25","21",{}]]

@@ -1,6 +1,7 @@
-:HL["/_next/static/css/d22b7d66267b40c8.css","style"]
+:HL["/_next/static/css/6d3030ca2df82eda.css","style"]
+:HL["/_next/static/css/c685ae06251bc5be.css","style"]
 :HL["/images/students.jpg","image"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"campaign","t":"d","k":"bba-2027","s":[]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"admissions","h":96,"c":"$Q2"}]]
-0:{"b":"c2N33nN_rS1-yWrcWuejh","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"v7F5Bc7hxy28VGdeqDhSY","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
