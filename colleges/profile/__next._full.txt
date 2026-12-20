@@ -1,17 +1,17 @@
 1:"$Sreact.fragment"
 2:"static/chunks/8500-107859ed31978aa3.js"
 3:"static/chunks/6626-e551795427742032.js"
-4:"static/chunks/app/layout-d8ae01eac792984a.js"
+4:"static/chunks/app/layout-b8e4d954f67d6748.js"
 5:I[1656,["8500","$2","6626","$3","7177","$4"],"Shell"]
 6:I[7121,[],""]
 7:I[4581,[],""]
 8:"static/chunks/44530001-f89b4e82f73c8d3e.js"
 9:"static/chunks/736-0d115442fe7338e2.js"
 a:"static/chunks/4178-1b4c8e148da090b2.js"
-b:"static/chunks/6277-fb6ac35592ddadd1.js"
+b:"static/chunks/6277-56079501c17fe6cc.js"
 c:"static/chunks/2480-df04d90aa0eafbed.js"
 d:"static/chunks/8947-243d1c02af591093.js"
-e:"static/chunks/9080-757cdb02c71b607f.js"
+e:"static/chunks/9080-046e5261b981d4a0.js"
 f:"static/chunks/app/colleges/page-9c5586edfb3b847d.js"
 10:I[8500,["5730","$8","8500","$2","736","$9","6626","$3","4178","$a","6277","$b","2480","$c","8947","$d","9080","$e","8569","$f"],""]
 11:I[893,["8500","$2","6626","$3","7177","$4"],"Consent"]
@@ -31,7 +31,7 @@ f:"static/chunks/app/colleges/page-9c5586edfb3b847d.js"
 15:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","section",null,{"className":"section container catalogue-public-page","children":["$","$16",null,{"fallback":["$","p",null,{"role":"status","children":"Loading college information…"}],"children":["$","$L19",null,{}]}]}],null,["$","$L1a",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@1b"}]}]]}],"p":false,"v":null}}]]
 14:[["children",{"s":"profile","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$13"},"c":"$Q15"}]]
 12:[["children",{"s":"colleges","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$13"},"c":"$Q14"}]]
-0:{"P":null,"c":["","colleges","profile",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/6d3030ca2df82eda.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/c685ae06251bc5be.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":[["$","$L5",null,{"children":["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","section",null,{"className":"section container empty-state","children":[["$","span",null,{"className":"eyebrow","children":"LET’S GET YOU BACK ON TRACK"}],["$","h1",null,{"children":"That page isn’t here."}],["$","p",null,{"children":"Explore your options from the homepage, or get in touch with a question."}],["$","$L10",null,{"href":"/","children":"Back to Home","className":"button button-primary","ref":null}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$L11",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Q12"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1d",null,{"children":"$L1e"}],["$","$L20",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L21"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$22",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"v7F5Bc7hxy28VGdeqDhSY"}
+0:{"P":null,"c":["","colleges","profile",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/6d3030ca2df82eda.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/c685ae06251bc5be.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":[["$","$L5",null,{"children":["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","section",null,{"className":"section container empty-state","children":[["$","span",null,{"className":"eyebrow","children":"LET’S GET YOU BACK ON TRACK"}],["$","h1",null,{"children":"That page isn’t here."}],["$","p",null,{"children":"Explore your options from the homepage, or get in touch with a question."}],["$","$L10",null,{"href":"/","children":"Back to Home","className":"button button-primary","ref":null}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$L11",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Q12"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1d",null,{"children":"$L1e"}],["$","$L20",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L21"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$22",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"_kV1UQL8AgP5btS8kkODz"}
 13:C
 1e:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#a8104a"}]]
 23:I[6869,[],"IconMark"]
