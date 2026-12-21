@@ -1,6 +1,6 @@
-:HL["/_next/static/css/b1332bcac7e750ce.css","style"]
+:HL["/_next/static/css/d7c6b05f0fb1c84c.css","style"]
 :HL["/_next/static/css/c685ae06251bc5be.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"law","s":[]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"courses","h":96,"c":"$Q2"}]]
-0:{"b":"eLdI_Uc6kbdrInDl1DIi0","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"ckMHO_yK8PRJ_wQhBkygJ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
